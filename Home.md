@@ -11,6 +11,8 @@ The entire app would be built on Angularjs and BuildFire. Here in angularjs we w
 * buildfire.services
 * buildfire.deeplink
 * buildfire.spinner
+
+
 For more information refer to BuildFire Wiki. 
 In addition of these we would explore some of the angularJs and jquery based. There are some animation need to perform on app. Angular-Animate is the angularjs module that will help us on those animation. Angular-Route is used to navigate to different view in app.
 
